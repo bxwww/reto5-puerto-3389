@@ -1,0 +1,812 @@
+﻿[
+    {
+        "Equipo":  "DC01",
+        "Control":  "Firewall",
+        "Estado":  "OK",
+        "Detalle":  "Domain: activo, entrada Block, salida Allow"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "Firewall",
+        "Estado":  "OK",
+        "Detalle":  "Private: activo, entrada Block, salida Allow"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "Firewall",
+        "Estado":  "OK",
+        "Detalle":  "Public: activo, entrada Block, salida Allow"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "ReglaAllow",
+        "Estado":  "OK",
+        "Detalle":  "RDP - solo desde Administracion (VMnet4) | puertos: 3389 | origen: 10.10.30.0/255.255.255.0 | origen de la regla: GroupPolicy"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "ReglaAllow",
+        "Estado":  "ALERTA",
+        "Detalle":  "Core Networking - IPv6 (IPv6-In) | puertos: Any | origen: Any | origen de la regla: Local"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "ReglaAllow",
+        "Estado":  "ALERTA",
+        "Detalle":  "Delivery Optimization (UDP-In) | puertos: 7680 | origen: Any | origen de la regla: Local"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "ReglaAllow",
+        "Estado":  "OK",
+        "Detalle":  "Cast to Device streaming server (RTCP-Streaming-In) | puertos: Any | origen: LocalSubnet | origen de la regla: Local"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "ReglaAllow",
+        "Estado":  "OK",
+        "Detalle":  "Core Networking - Router Advertisement (ICMPv6-In) | puertos: RPC | origen: fe80::/64 | origen de la regla: Local"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "ReglaAllow",
+        "Estado":  "ALERTA",
+        "Detalle":  "Core Networking - Destination Unreachable Fragmentation Needed (ICMPv4-In) | puertos: RPC | origen: Any | origen de la regla: Local"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "ReglaAllow",
+        "Estado":  "ALERTA",
+        "Detalle":  "Core Networking - Dynamic Host Configuration Protocol (DHCP-In) | puertos: 68 | origen: Any | origen de la regla: Local"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "ReglaAllow",
+        "Estado":  "ALERTA",
+        "Detalle":  "File and Printer Sharing (Spooler Service - RPC) | puertos: RPC | origen: Any | origen de la regla: Local"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "ReglaAllow",
+        "Estado":  "ALERTA",
+        "Detalle":  "Core Networking - Dynamic Host Configuration Protocol for IPv6(DHCPV6-In) | puertos: 546 | origen: Any | origen de la regla: Local"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "ReglaAllow",
+        "Estado":  "ALERTA",
+        "Detalle":  "Cast to Device streaming server (RTCP-Streaming-In) | puertos: Any | origen: Any | origen de la regla: Local"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "ReglaAllow",
+        "Estado":  "ALERTA",
+        "Detalle":  "Core Networking - Neighbor Discovery Solicitation (ICMPv6-In) | puertos: RPC | origen: Any | origen de la regla: Local"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "ReglaAllow",
+        "Estado":  "ALERTA",
+        "Detalle":  "Cast to Device streaming server (RTSP-Streaming-In) | puertos: 23554,23555,23556 | origen: Any | origen de la regla: Local"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "ReglaAllow",
+        "Estado":  "OK",
+        "Detalle":  "Microsoft Media Foundation Network Source IN [UDP 5004-5009] | puertos: 5000-5020 | origen: LocalSubnet | origen de la regla: Local"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "ReglaAllow",
+        "Estado":  "ALERTA",
+        "Detalle":  "Windows Management Instrumentation (ASync-In) | puertos: Any | origen: Any | origen de la regla: Local"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "ReglaAllow",
+        "Estado":  "ALERTA",
+        "Detalle":  "Windows Management Instrumentation (WMI-In) | puertos: Any | origen: Any | origen de la regla: Local"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "ReglaAllow",
+        "Estado":  "ALERTA",
+        "Detalle":  "Windows Remote Management (HTTP-In) | puertos: 5985 | origen: Any | origen de la regla: Local"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "ReglaAllow",
+        "Estado":  "OK",
+        "Detalle":  "Cast to Device functionality (qWave-UDP-In) | puertos: 2177 | origen: PlayToDevice | origen de la regla: Local"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "ReglaAllow",
+        "Estado":  "ALERTA",
+        "Detalle":  "Delivery Optimization (TCP-In) | puertos: 7680 | origen: Any | origen de la regla: Local"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "ReglaAllow",
+        "Estado":  "ALERTA",
+        "Detalle":  "File and Printer Sharing (NB-Name-In) | puertos: 137 | origen: Any | origen de la regla: Local"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "ReglaAllow",
+        "Estado":  "ALERTA",
+        "Detalle":  "Core Networking - Router Solicitation (ICMPv6-In) | puertos: RPC | origen: Any | origen de la regla: Local"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "ReglaAllow",
+        "Estado":  "ALERTA",
+        "Detalle":  "Windows Management Instrumentation (DCOM-In) | puertos: 135 | origen: Any | origen de la regla: Local"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "ReglaAllow",
+        "Estado":  "ALERTA",
+        "Detalle":  "DIAL protocol server (HTTP-In) | puertos: 10247 | origen: Any | origen de la regla: Local"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "ReglaAllow",
+        "Estado":  "ALERTA",
+        "Detalle":  "File and Printer Sharing (Spooler Service - RPC-EPMAP) | puertos: RPCEPMap | origen: Any | origen de la regla: Local"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "ReglaAllow",
+        "Estado":  "OK",
+        "Detalle":  "Microsoft Media Foundation Network Source IN [TCP 554] | puertos: 554,8554-8558 | origen: LocalSubnet | origen de la regla: Local"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "ReglaAllow",
+        "Estado":  "ALERTA",
+        "Detalle":  "Core Networking - Neighbor Discovery Advertisement (ICMPv6-In) | puertos: RPC | origen: Any | origen de la regla: Local"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "ReglaAllow",
+        "Estado":  "ALERTA",
+        "Detalle":  "File and Printer Sharing (NB-Session-In) | puertos: 139 | origen: Any | origen de la regla: Local"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "ReglaAllow",
+        "Estado":  "ALERTA",
+        "Detalle":  "Core Networking - Parameter Problem (ICMPv6-In) | puertos: RPC | origen: Any | origen de la regla: Local"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "ReglaAllow",
+        "Estado":  "OK",
+        "Detalle":  "Cast to Device streaming server (HTTP-Streaming-In) | puertos: 10246 | origen: LocalSubnet | origen de la regla: Local"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "ReglaAllow",
+        "Estado":  "OK",
+        "Detalle":  "Cast to Device functionality (qWave-TCP-In) | puertos: 2177 | origen: PlayToDevice | origen de la regla: Local"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "ReglaAllow",
+        "Estado":  "ALERTA",
+        "Detalle":  "File and Printer Sharing (Echo Request - ICMPv4-In) | puertos: RPC | origen: Any | origen de la regla: Local"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "ReglaAllow",
+        "Estado":  "ALERTA",
+        "Detalle":  "Core Networking - Teredo (UDP-In) | puertos: Teredo | origen: Any | origen de la regla: Local"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "ReglaAllow",
+        "Estado":  "ALERTA",
+        "Detalle":  "File and Printer Sharing (SMB-In) | puertos: 445 | origen: Any | origen de la regla: Local"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "ReglaAllow",
+        "Estado":  "ALERTA",
+        "Detalle":  "Cast to Device SSDP Discovery (UDP-In) | puertos: PlayToDiscovery | origen: Any | origen de la regla: Local"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "ReglaAllow",
+        "Estado":  "OK",
+        "Detalle":  "mDNS (UDP-In) | puertos: 5353 | origen: LocalSubnet | origen de la regla: Local"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "ReglaAllow",
+        "Estado":  "OK",
+        "Detalle":  "Cast to Device UPnP Events (TCP-In) | puertos: 2869 | origen: PlayToDevice | origen de la regla: Local"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "ReglaAllow",
+        "Estado":  "ALERTA",
+        "Detalle":  "Core Networking - Packet Too Big (ICMPv6-In) | puertos: RPC | origen: Any | origen de la regla: Local"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "ReglaAllow",
+        "Estado":  "ALERTA",
+        "Detalle":  "Core Networking - IPHTTPS (TCP-In) | puertos: IPHTTPSIn | origen: Any | origen de la regla: Local"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "ReglaAllow",
+        "Estado":  "ALERTA",
+        "Detalle":  "AllJoyn Router (TCP-In) | puertos: 9955 | origen: Any | origen de la regla: Local"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "ReglaAllow",
+        "Estado":  "ALERTA",
+        "Detalle":  "AllJoyn Router (UDP-In) | puertos: Any | origen: Any | origen de la regla: Local"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "ReglaAllow",
+        "Estado":  "OK",
+        "Detalle":  "Core Networking - Multicast Listener Done (ICMPv6-In) | puertos: RPC | origen: LocalSubnet6 | origen de la regla: Local"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "ReglaAllow",
+        "Estado":  "OK",
+        "Detalle":  "Cast to Device streaming server (RTSP-Streaming-In) | puertos: 23554,23555,23556 | origen: LocalSubnet | origen de la regla: Local"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "ReglaAllow",
+        "Estado":  "ALERTA",
+        "Detalle":  "Core Networking - Destination Unreachable (ICMPv6-In) | puertos: RPC | origen: Any | origen de la regla: Local"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "ReglaAllow",
+        "Estado":  "OK",
+        "Detalle":  "Windows Remote Management (HTTP-In) | puertos: 5985 | origen: LocalSubnet | origen de la regla: Local"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "ReglaAllow",
+        "Estado":  "ALERTA",
+        "Detalle":  "File and Printer Sharing (Echo Request - ICMPv6-In) | puertos: RPC | origen: Any | origen de la regla: Local"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "ReglaAllow",
+        "Estado":  "OK",
+        "Detalle":  "Cast to Device streaming server (RTCP-Streaming-In) | puertos: Any | origen: PlayToDevice | origen de la regla: Local"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "ReglaAllow",
+        "Estado":  "ALERTA",
+        "Detalle":  "Cast to Device streaming server (HTTP-Streaming-In) | puertos: 10246 | origen: Any | origen de la regla: Local"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "ReglaAllow",
+        "Estado":  "OK",
+        "Detalle":  "Cast to Device streaming server (HTTP-Streaming-In) | puertos: 10246 | origen: PlayToDevice | origen de la regla: Local"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "ReglaAllow",
+        "Estado":  "ALERTA",
+        "Detalle":  "Core Networking - Internet Group Management Protocol (IGMP-In) | puertos: Any | origen: Any | origen de la regla: Local"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "ReglaAllow",
+        "Estado":  "OK",
+        "Detalle":  "Cast to Device streaming server (RTSP-Streaming-In) | puertos: 23554,23555,23556 | origen: PlayToDevice | origen de la regla: Local"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "ReglaAllow",
+        "Estado":  "OK",
+        "Detalle":  "Core Networking - Multicast Listener Report v2 (ICMPv6-In) | puertos: RPC | origen: LocalSubnet6 | origen de la regla: Local"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "ReglaAllow",
+        "Estado":  "ALERTA",
+        "Detalle":  "File and Printer Sharing (NB-Datagram-In) | puertos: 138 | origen: Any | origen de la regla: Local"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "ReglaAllow",
+        "Estado":  "OK",
+        "Detalle":  "Core Networking - Multicast Listener Query (ICMPv6-In) | puertos: RPC | origen: LocalSubnet6 | origen de la regla: Local"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "ReglaAllow",
+        "Estado":  "OK",
+        "Detalle":  "File and Printer Sharing (LLMNR-UDP-In) | puertos: 5355 | origen: LocalSubnet | origen de la regla: Local"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "ReglaAllow",
+        "Estado":  "OK",
+        "Detalle":  "Core Networking - Multicast Listener Report (ICMPv6-In) | puertos: RPC | origen: LocalSubnet6 | origen de la regla: Local"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "ReglaAllow",
+        "Estado":  "OK",
+        "Detalle":  "DIAL protocol server (HTTP-In) | puertos: 10247 | origen: LocalSubnet | origen de la regla: Local"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "ReglaAllow",
+        "Estado":  "ALERTA",
+        "Detalle":  "Core Networking - Time Exceeded (ICMPv6-In) | puertos: RPC | origen: Any | origen de la regla: Local"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "ReglaAllow",
+        "Estado":  "ALERTA",
+        "Detalle":  "mDNS (UDP-In) | puertos: 5353 | origen: Any | origen de la regla: Local"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "ReglaAllow",
+        "Estado":  "OK",
+        "Detalle":  "mDNS (UDP-In) | puertos: 5353 | origen: LocalSubnet | origen de la regla: Local"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "ReglaAllow",
+        "Estado":  "ALERTA",
+        "Detalle":  "Your account | puertos: Any | origen: Any | origen de la regla: Local"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "ReglaAllow",
+        "Estado":  "ALERTA",
+        "Detalle":  "Work or school account | puertos: Any | origen: Any | origen de la regla: Local"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "ReglaAllow",
+        "Estado":  "ALERTA",
+        "Detalle":  "Start | puertos: Any | origen: Any | origen de la regla: Local"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "ReglaAllow",
+        "Estado":  "ALERTA",
+        "Detalle":  "Windows Search | puertos: Any | origen: Any | origen de la regla: Local"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "ReglaAllow",
+        "Estado":  "ALERTA",
+        "Detalle":  "Desktop App Web Viewer | puertos: Any | origen: Any | origen de la regla: Local"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "ReglaAllow",
+        "Estado":  "ALERTA",
+        "Detalle":  "Your account | puertos: Any | origen: Any | origen de la regla: Local"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "ReglaAllow",
+        "Estado":  "ALERTA",
+        "Detalle":  "Work or school account | puertos: Any | origen: Any | origen de la regla: Local"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "ReglaAllow",
+        "Estado":  "ALERTA",
+        "Detalle":  "Start | puertos: Any | origen: Any | origen de la regla: Local"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "ReglaAllow",
+        "Estado":  "ALERTA",
+        "Detalle":  "Windows Search | puertos: Any | origen: Any | origen de la regla: Local"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "ReglaAllow",
+        "Estado":  "ALERTA",
+        "Detalle":  "Desktop App Web Viewer | puertos: Any | origen: Any | origen de la regla: Local"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "ReglaAllow",
+        "Estado":  "ALERTA",
+        "Detalle":  "Microsoft Edge (mDNS-In) | puertos: 5353 | origen: Any | origen de la regla: Local"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "ReglaAllow",
+        "Estado":  "ALERTA",
+        "Detalle":  "Kerberos Key Distribution Center (TCP-In) | puertos: 88 | origen: Any | origen de la regla: Local"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "ReglaAllow",
+        "Estado":  "ALERTA",
+        "Detalle":  "Kerberos Key Distribution Center (UDP-In) | puertos: 88 | origen: Any | origen de la regla: Local"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "ReglaAllow",
+        "Estado":  "ALERTA",
+        "Detalle":  "Microsoft Key Distribution Service (RPC) | puertos: RPC | origen: Any | origen de la regla: Local"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "ReglaAllow",
+        "Estado":  "ALERTA",
+        "Detalle":  "DFS Management (TCP-In) | puertos: RPC | origen: Any | origen de la regla: Local"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "ReglaAllow",
+        "Estado":  "ALERTA",
+        "Detalle":  "DFS Management (DCOM-In) | puertos: 135 | origen: Any | origen de la regla: Local"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "ReglaAllow",
+        "Estado":  "ALERTA",
+        "Detalle":  "Active Directory Web Services (TCP-In) | puertos: 9389 | origen: Any | origen de la regla: Local"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "ReglaAllow",
+        "Estado":  "ALERTA",
+        "Detalle":  "Kerberos Key Distribution Center - PCR (TCP-In) | puertos: 464 | origen: Any | origen de la regla: Local"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "ReglaAllow",
+        "Estado":  "ALERTA",
+        "Detalle":  "DFS Management (SMB-In) | puertos: 445 | origen: Any | origen de la regla: Local"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "ReglaAllow",
+        "Estado":  "ALERTA",
+        "Detalle":  "DFS Management (WMI-In) | puertos: RPC | origen: Any | origen de la regla: Local"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "ReglaAllow",
+        "Estado":  "ALERTA",
+        "Detalle":  "DFS Replication (RPC-EPMAP) | puertos: RPCEPMap | origen: Any | origen de la regla: Local"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "ReglaAllow",
+        "Estado":  "ALERTA",
+        "Detalle":  "File Replication (RPC-EPMAP) | puertos: RPCEPMap | origen: Any | origen de la regla: Local"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "ReglaAllow",
+        "Estado":  "ALERTA",
+        "Detalle":  "Active Directory Domain Controller - SAM/LSA (NP-TCP-In) | puertos: 445 | origen: Any | origen de la regla: Local"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "ReglaAllow",
+        "Estado":  "ALERTA",
+        "Detalle":  "DFS Replication (RPC-In) | puertos: RPC | origen: Any | origen de la regla: Local"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "ReglaAllow",
+        "Estado":  "ALERTA",
+        "Detalle":  "File Replication (RPC) | puertos: RPC | origen: Any | origen de la regla: Local"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "ReglaAllow",
+        "Estado":  "ALERTA",
+        "Detalle":  "Active Directory Domain Controller (RPC) | puertos: RPC | origen: Any | origen de la regla: Local"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "ReglaAllow",
+        "Estado":  "ALERTA",
+        "Detalle":  "Active Directory Domain Controller - SAM/LSA (NP-UDP-In) | puertos: 445 | origen: Any | origen de la regla: Local"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "ReglaAllow",
+        "Estado":  "ALERTA",
+        "Detalle":  "Kerberos Key Distribution Center - PCR (UDP-In) | puertos: 464 | origen: Any | origen de la regla: Local"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "ReglaAllow",
+        "Estado":  "ALERTA",
+        "Detalle":  "Active Directory Domain Controller - LDAP (TCP-In) | puertos: 389 | origen: Any | origen de la regla: Local"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "ReglaAllow",
+        "Estado":  "ALERTA",
+        "Detalle":  "Active Directory Domain Controller - LDAP (UDP-In) | puertos: 389 | origen: Any | origen de la regla: Local"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "ReglaAllow",
+        "Estado":  "ALERTA",
+        "Detalle":  "Active Directory Domain Controller - LDAP for Global Catalog (TCP-In) | puertos: 3268 | origen: Any | origen de la regla: Local"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "ReglaAllow",
+        "Estado":  "ALERTA",
+        "Detalle":  "Active Directory Domain Controller - Secure LDAP for Global Catalog (TCP-In) | puertos: 3269 | origen: Any | origen de la regla: Local"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "ReglaAllow",
+        "Estado":  "ALERTA",
+        "Detalle":  "Active Directory Domain Controller (RPC-EPMAP) | puertos: RPCEPMap | origen: Any | origen de la regla: Local"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "ReglaAllow",
+        "Estado":  "ALERTA",
+        "Detalle":  "Active Directory Domain Controller - Secure LDAP (TCP-In) | puertos: 636 | origen: Any | origen de la regla: Local"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "ReglaAllow",
+        "Estado":  "ALERTA",
+        "Detalle":  "Active Directory Domain Controller - W32Time (NTP-UDP-In) | puertos: 123 | origen: Any | origen de la regla: Local"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "ReglaAllow",
+        "Estado":  "ALERTA",
+        "Detalle":  "Active Directory Domain Controller -  Echo Request (ICMPv4-In) | puertos: RPC | origen: Any | origen de la regla: Local"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "ReglaAllow",
+        "Estado":  "ALERTA",
+        "Detalle":  "Active Directory Domain Controller -  Echo Request (ICMPv6-In) | puertos: RPC | origen: Any | origen de la regla: Local"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "ReglaAllow",
+        "Estado":  "ALERTA",
+        "Detalle":  "Microsoft Key Distribution Service (RPC EPMAP) | puertos: RPCEPMap | origen: Any | origen de la regla: Local"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "ReglaAllow",
+        "Estado":  "ALERTA",
+        "Detalle":  "Active Directory Domain Controller - NetBIOS name resolution (UDP-In) | puertos: 138 | origen: Any | origen de la regla: Local"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "ReglaAllow",
+        "Estado":  "ALERTA",
+        "Detalle":  "DNS (UDP, Incoming) | puertos: 53 | origen: Any | origen de la regla: Local"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "ReglaAllow",
+        "Estado":  "ALERTA",
+        "Detalle":  "RPC (TCP, Incoming) | puertos: RPC | origen: Any | origen de la regla: Local"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "ReglaAllow",
+        "Estado":  "ALERTA",
+        "Detalle":  "DNS (TCP, Incoming) | puertos: 53 | origen: Any | origen de la regla: Local"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "ReglaAllow",
+        "Estado":  "ALERTA",
+        "Detalle":  "RPC Endpoint Mapper (TCP, Incoming) | puertos: RPCEPMap | origen: Any | origen de la regla: Local"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "ReglaAllow",
+        "Estado":  "ALERTA",
+        "Detalle":  "File Server Remote Management (DCOM-In) | puertos: 135 | origen: Any | origen de la regla: Local"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "ReglaAllow",
+        "Estado":  "ALERTA",
+        "Detalle":  "File Server Remote Management (WMI-In) | puertos: RPC | origen: Any | origen de la regla: Local"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "ReglaAllow",
+        "Estado":  "ALERTA",
+        "Detalle":  "File Server Remote Management (SMB-In) | puertos: 445 | origen: Any | origen de la regla: Local"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "Escucha",
+        "Estado":  "INFO",
+        "Detalle":  "10.10.20.10:53 (dns)"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "Escucha",
+        "Estado":  "INFO",
+        "Detalle":  ":::88 (lsass)"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "Escucha",
+        "Estado":  "INFO",
+        "Detalle":  ":::135 (svchost)"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "Escucha",
+        "Estado":  "INFO",
+        "Detalle":  "10.10.30.11:139 (System)"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "Escucha",
+        "Estado":  "INFO",
+        "Detalle":  ":::389 (lsass)"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "Escucha",
+        "Estado":  "INFO",
+        "Detalle":  ":::445 (System)"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "Escucha",
+        "Estado":  "INFO",
+        "Detalle":  ":::464 (lsass)"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "Escucha",
+        "Estado":  "INFO",
+        "Detalle":  ":::593 (svchost)"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "Escucha",
+        "Estado":  "INFO",
+        "Detalle":  ":::636 (lsass)"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "Escucha",
+        "Estado":  "INFO",
+        "Detalle":  "0.0.0.0:3268 (lsass)"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "Escucha",
+        "Estado":  "INFO",
+        "Detalle":  "0.0.0.0:3269 (lsass)"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "Escucha",
+        "Estado":  "INFO",
+        "Detalle":  ":::3389 (svchost)"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "Escucha",
+        "Estado":  "INFO",
+        "Detalle":  ":::5985 (System)"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "Escucha",
+        "Estado":  "INFO",
+        "Detalle":  "0.0.0.0:9389 (Microsoft.ActiveDirectory.WebServices)"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "Escucha",
+        "Estado":  "INFO",
+        "Detalle":  ":::47001 (System)"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "Escucha",
+        "Estado":  "INFO",
+        "Detalle":  ":::49664 (lsass)"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "Escucha",
+        "Estado":  "INFO",
+        "Detalle":  "0.0.0.0:49665 (wininit)"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "Escucha",
+        "Estado":  "INFO",
+        "Detalle":  ":::49666 (svchost)"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "Escucha",
+        "Estado":  "INFO",
+        "Detalle":  "0.0.0.0:49667 (svchost)"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "Escucha",
+        "Estado":  "INFO",
+        "Detalle":  ":::49668 (lsass)"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "Escucha",
+        "Estado":  "INFO",
+        "Detalle":  ":::49670 (svchost)"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "Escucha",
+        "Estado":  "INFO",
+        "Detalle":  "0.0.0.0:49671 (lsass)"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "Escucha",
+        "Estado":  "INFO",
+        "Detalle":  ":::49674 (services)"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "Escucha",
+        "Estado":  "INFO",
+        "Detalle":  ":::49686 (dns)"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "Remoto",
+        "Estado":  "OK",
+        "Detalle":  "10.10.20.20:22 esperado Closed, real Closed"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "Remoto",
+        "Estado":  "OK",
+        "Detalle":  "10.10.20.20:80 esperado Closed, real Closed"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "Remoto",
+        "Estado":  "OK",
+        "Detalle":  "10.10.20.20:3306 esperado Closed, real Closed"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "Remoto",
+        "Estado":  "OK",
+        "Detalle":  "10.10.20.20:8080 esperado Closed, real Closed"
+    }
+]

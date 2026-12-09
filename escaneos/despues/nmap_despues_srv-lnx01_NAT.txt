@@ -1,0 +1,9 @@
+# Nmap 7.92 scan initiated Tue Dec  8 19:42:10 2026 as: nmap -sV -p- -oN nmap_despues_srv-lnx01_NAT.txt 172.16.41.139
+Nmap scan report for 172.16.41.139
+Host is up (0.00021s latency).
+All 65535 scanned ports on 172.16.41.139 are in ignored states.
+Not shown: 65535 filtered tcp ports (no-response)
+MAC Address: 00:0C:29:82:13:F4 (VMware)
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Tue Dec  8 20:04:17 2026 -- 1 IP address (1 host up) scanned in 1327.10 seconds

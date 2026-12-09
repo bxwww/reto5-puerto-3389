@@ -1,0 +1,206 @@
+﻿[
+    {
+        "Equipo":  "DC01",
+        "Control":  "Firewall",
+        "Estado":  "OK",
+        "Detalle":  "Domain: activo, entrada Block, salida Allow, reglas locales: False"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "Firewall",
+        "Estado":  "OK",
+        "Detalle":  "Private: activo, entrada Block, salida Allow, reglas locales: False"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "Firewall",
+        "Estado":  "OK",
+        "Detalle":  "Public: activo, entrada Block, salida Allow, reglas locales: False"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "ReglaAllow",
+        "Estado":  "OK",
+        "Detalle":  "RDP - solo desde Administracion (VMnet4) | puertos: 3389 | origen: 10.10.30.0/255.255.255.0 | origen de la regla: GroupPolicy"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "ReglaAllow",
+        "Estado":  "INFO",
+        "Detalle":  "103 reglas locales Allow ignoradas: la GPO tiene AllowLocalFirewallRules = False"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "Escucha",
+        "Estado":  "INFO",
+        "Detalle":  "10.10.20.10:53 (dns)"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "Escucha",
+        "Estado":  "INFO",
+        "Detalle":  ":::88 (lsass)"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "Escucha",
+        "Estado":  "INFO",
+        "Detalle":  ":::135 (svchost)"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "Escucha",
+        "Estado":  "INFO",
+        "Detalle":  "10.10.30.11:139 (System)"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "Escucha",
+        "Estado":  "INFO",
+        "Detalle":  ":::389 (lsass)"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "Escucha",
+        "Estado":  "INFO",
+        "Detalle":  ":::445 (System)"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "Escucha",
+        "Estado":  "INFO",
+        "Detalle":  ":::464 (lsass)"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "Escucha",
+        "Estado":  "INFO",
+        "Detalle":  ":::593 (svchost)"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "Escucha",
+        "Estado":  "INFO",
+        "Detalle":  "0.0.0.0:636 (lsass)"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "Escucha",
+        "Estado":  "INFO",
+        "Detalle":  "0.0.0.0:3268 (lsass)"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "Escucha",
+        "Estado":  "INFO",
+        "Detalle":  "0.0.0.0:3269 (lsass)"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "Escucha",
+        "Estado":  "INFO",
+        "Detalle":  "0.0.0.0:3389 (svchost)"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "Escucha",
+        "Estado":  "INFO",
+        "Detalle":  ":::5985 (System)"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "Escucha",
+        "Estado":  "INFO",
+        "Detalle":  "0.0.0.0:9389 (Microsoft.ActiveDirectory.WebServices)"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "Escucha",
+        "Estado":  "INFO",
+        "Detalle":  ":::47001 (System)"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "Escucha",
+        "Estado":  "INFO",
+        "Detalle":  ":::49664 (lsass)"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "Escucha",
+        "Estado":  "INFO",
+        "Detalle":  "0.0.0.0:49665 (wininit)"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "Escucha",
+        "Estado":  "INFO",
+        "Detalle":  "0.0.0.0:49666 (svchost)"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "Escucha",
+        "Estado":  "INFO",
+        "Detalle":  ":::49667 (svchost)"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "Escucha",
+        "Estado":  "INFO",
+        "Detalle":  ":::49668 (lsass)"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "Escucha",
+        "Estado":  "INFO",
+        "Detalle":  ":::49670 (svchost)"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "Escucha",
+        "Estado":  "INFO",
+        "Detalle":  ":::49671 (lsass)"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "Escucha",
+        "Estado":  "INFO",
+        "Detalle":  "0.0.0.0:49674 (services)"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "Escucha",
+        "Estado":  "INFO",
+        "Detalle":  ":::49686 (dns)"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "Escucha",
+        "Estado":  "INFO",
+        "Detalle":  ":::49721 (dfsrs)"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "Remoto",
+        "Estado":  "OK",
+        "Detalle":  "10.10.20.20:22 esperado Closed, real Closed"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "Remoto",
+        "Estado":  "OK",
+        "Detalle":  "10.10.20.20:80 esperado Closed, real Closed"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "Remoto",
+        "Estado":  "OK",
+        "Detalle":  "10.10.20.20:3306 esperado Closed, real Closed"
+    },
+    {
+        "Equipo":  "DC01",
+        "Control":  "Remoto",
+        "Estado":  "OK",
+        "Detalle":  "10.10.20.20:8080 esperado Closed, real Closed"
+    }
+]

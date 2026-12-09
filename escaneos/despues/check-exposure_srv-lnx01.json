@@ -1,0 +1,16 @@
+{"host":"srv-lnx01","fecha":"2026-12-09T01:57:57+00:00","permitidos":"22,80","hallazgos":0,"resultados":[
+  {"control":"escucha","estado":"OK","detalle":"tcp 0.0.0.0:22 (sshd) permitido por la matriz"},
+  {"control":"escucha","estado":"OK","detalle":"tcp 10.10.20.20:80 (rootlesskit) permitido por la matriz"},
+  {"control":"escucha","estado":"OK","detalle":"tcp [::]:22 (sshd) permitido por la matriz"},
+  {"control":"ufw","estado":"OK","detalle":"UFW activo"},
+  {"control":"ufw","estado":"OK","detalle":"Politica de entrada por defecto: deny"},
+  {"control":"docker","estado":"INFO","detalle":"Docker rootless de usradmin (uid 1000) en ejecucion"},
+  {"control":"docker","estado":"OK","detalle":"stack-proxy-1 publica solo 10.10.20.20:80"},
+  {"control":"docker","estado":"OK","detalle":"stack-app-1 no publica puertos al host"},
+  {"control":"docker","estado":"OK","detalle":"stack-db-1 no publica puertos al host"},
+  {"control":"ssh","estado":"OK","detalle":"permitrootlogin = no"},
+  {"control":"ssh","estado":"OK","detalle":"passwordauthentication = no"},
+  {"control":"ssh","estado":"OK","detalle":"pubkeyauthentication = yes"},
+  {"control":"ssh","estado":"OK","detalle":"x11forwarding = no"},
+  {"control":"ssh","estado":"OK","detalle":"allowgroups ssh-admins"}
+]}

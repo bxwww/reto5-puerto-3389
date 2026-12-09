@@ -1,0 +1,6 @@
+abi <abi/4.0>,
+include <tunables/global>
+/home/usradmin/bin/rootlesskit flags=(unconfined) {
+  userns,
+  include if exists <local/home.usradmin.bin.rootlesskit>
+}
