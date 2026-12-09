@@ -7,7 +7,7 @@ Laboratorio: DC01 (Windows Server 2022, AD `contactopanama.local`), SRV-LNX01 (U
 
 | Carpeta | Contenido |
 |---|---|
-| `docs/` | Matriz de flujos y diagrama de segmentación |
+| `docs/` | Matriz de flujos y segmentación, matriz de riesgos con ATT&CK y matriz control ↔ configuración ↔ evidencia |
 | `scripts/` | **`Test-OpenPorts.ps1`** (PowerShell, DC01) y **`check-exposure.sh`** (Bash, SRV-LNX01) |
 | `dc01/gpo/` | Exportación de la GPO **FW-Servidores-Denegacion-por-defecto** (backup y reporte HTML) |
 | `dc01/derechos_usuario.cfg` | Derechos de usuario (`SeRemoteInteractiveLogonRight = GG-Admins-RDP`) |
